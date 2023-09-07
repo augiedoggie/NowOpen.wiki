@@ -2,17 +2,23 @@
 
 There are no special package requirements for building the project from source.  The only tool required is `jam` which is included with Haiku by default.
 
-To build the basic `Now Open` template application and the predefined launchers:
+To build the basic `Now Open` template application:
 
 ```
 ~> cd NowOpen
 ~/NowOpen> jam
 ```
 
+To build all predefined launchers:
+
+```
+~/NowOpen> jam predefined
+```
+
 To build just one launcher you may specify it on the command line like:
 
 ```
-~/NowOpen> jam Now\ Open
+~/NowOpen> jam MPV
 ~/NowOpen> jam JarLauncher
 ...
 ```
